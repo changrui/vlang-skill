@@ -52,13 +52,6 @@ v-fullstack-dev/
 > 关于 V 0.5.2 的新变化（已核实）：JSON 用 `import json2`（vlib 正式模块，旧 `x.json2` 仅为别名）；
 > 新增 `vlib/i18n` 国际化模块（`load_tr_map` / `tr` / `tr_plural`）。详见 `references/i18n_json2.md`。
 
-## 与原技能的关系
-- 本技能合并了上述所有旧技能；旧版原文**未删除**，保留在 `~/.hermes/skills_bak_archive/`
-  （用户硬性偏好：保留可恢复，不直接删）。
-- 每个旧技能的去向见 `references/ARCHIVED.md`。
-- `vlang-coder` profile 的软链 `v-fullstack-dev` 已指向本目录（旧的 `v-lang-05x-patterns`
-  冗余软链已移除）。
-
 ## 维护约定（重要）
 用户硬性要求：**每踩到一个 V 0.5.x 编译期/运行期陷阱（pitfall），都要同时固化为两层资产**——
 1. 写入系统级约定 `~/.vaiv/conventions.md`（vaiv 会话自动注入 system 提示）；
